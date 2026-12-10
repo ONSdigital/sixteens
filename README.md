@@ -1,5 +1,7 @@
 # ONS pattern library - Deprecated
 
+⚠️ This repository was archived in December 2026 and is no longer in development. ⚠️
+
 This app is now deprecated, the app will be only updated for critical updates or bug fixes for areas of the site that have not been migrated to use the [dp-design-system](https://github.com/ONSdigital/dp-design-system).
 
 ## How to install and run
