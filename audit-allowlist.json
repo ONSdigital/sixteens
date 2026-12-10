@@ -7,6 +7,14 @@
         {
             "id": "CVE-2026-118764",
             "reason": "A vulnerability of minimatch that is not yet patched."
+        },
+        {
+            "id": "CVE-2026-138148",
+            "reason": "A vulnerability of picomatch that is not yet patched."
+        },
+        {
+            "id": "CVE-2026-140006",
+            "reason": "A vulnerability of minimatch that is not yet patched."
         }
     ]
 }
